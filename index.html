@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Online Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #444;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product {
+            background: white;
+            width: 220px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .product img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        button {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #218838;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Online Store</h1>
+    <p>Welcome to our E-commerce Website</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <a href="#">Cart (<span id="cart">0</span>)</a>
+</nav>
+
+<h2 id="products">Our Products</h2>
+
+<div class="products">
+
+    <div class="product">
+        <img src="https://placehold.co/300x200?text=Shoes" alt="Shoes">
+        <h3>Sports Shoes</h3>
+        <p>Price: ₹999</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://placehold.co/300x200?text=Watch" alt="Watch">
+        <h3>Smart Watch</h3>
+        <p>Price: ₹1499</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://placehold.co/300x200?text=Headphones" alt="Headphones">
+        <h3>Headphones</h3>
+        <p>Price: ₹799</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 My Online Store. All Rights Reserved.</p>
+</footer>
+
+<script>
+    let count = 0;
+
+    function addToCart() {
+        count++;
+        document.getElementById("cart").innerText = count;
+        alert("Product added to cart!");
+    }
+</script>
+
+</body>
+</html>
